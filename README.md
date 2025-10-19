@@ -2,6 +2,9 @@
     <img src="https://github.com/user-attachments/assets/ec60b0c4-87ba-48f4-981a-c55ed0e8497b" height="100" width="375" alt="banner" /><br>
 </h1>
 
+This project is a **custom fork of [Nanobrowser](https://github.com/nanobrowser/nanobrowser)**, created to empower **doctors and healthcare professionals** to **automate their daily tasks using AI**.
+
+We are adapting Nanobrowser’s powerful multi-agent system to streamline repetitive workflows in medical environments — from scheduling and documentation to information lookup and form processing — allowing doctors to focus more on patients and less on administrative work.
 
 <div align="center">
 
